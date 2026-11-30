@@ -29,7 +29,7 @@ Before we can run the application, we need to get the application source code on
 1. Clone the repo --> getting-started-nodejs using the following command:
     
     ```bash
-      git clone https://github.com/santhuhiremath2906-commits/getting-started-nodejs-nodejs.git
+      git clone https://github.com/santhuhiremath2906-commits/getting-started-nodejs.git
     ```
     
 2. View the contents of the cloned repository. We should see the following files and sub-directories.
