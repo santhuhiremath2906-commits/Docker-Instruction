@@ -251,14 +251,17 @@ To push an image, we first need to create a repository on Docker Hub.
     Why did it fail? The push command was looking for an image named `docker/getting-started-nodejs`, but didn't find one. If you run `docker image ls`, you won't see one either.
     
     To fix this, you need to tag your existing image you've built to give it another name.
+
+   Note: Before you push image to docker hub please use these commands "docker login -u <docker username>"
+         Add PAT (personal access token) as a password to login docker hub
     
-2. Use the `docker tag` command to give the `getting-started-nodejs` image a new name. Replace `YOUR-USER-NAME` with your Docker ID.
+3. Use the `docker tag` command to give the `getting-started-nodejs` image a new name. Replace `YOUR-USER-NAME` with your Docker ID.
     
     ```bash
       docker tag getting-started-nodejs YOUR-USER-NAME/getting-started-nodejs
     ```
     
-3. Now run the `docker push` command again. If you're copying the value from Docker Hub, you can drop the `tagname` part, as you didn't add a tag to the image name. If you don't specify a tag, Docker uses a tag called `latest`.
+4. Now run the `docker push` command again. If you're copying the value from Docker Hub, you can drop the `tagname` part, as you didn't add a tag to the image name. If you don't specify a tag, Docker uses a tag called `latest`.
     
     ```bash
       docker push YOUR-USER-NAME/getting-started-nodejs
