@@ -418,19 +418,16 @@ Remember that containers, by default, run in isolation and don't know anything a
 
 ## **Start MySQL**
 
-In the following steps, we'll create the network first and then attach the MySQL container at startup.
+In the following steps, we'll create the network first and then attach the MySQL container at startup. 
 
-1. Create the network.
+1. Create the network and to check the list of docker networks
     
     ```bash
       docker network create todo-app
+      docker network ls  
     ```
-  To check the list of docker networks
   
-      ```bash
-      docker network ls
-    ```
-
+  
 2. Start a MySQL container and attach it to the network. You're also going to define a few environment variables that the database will use to initialize the database. 
     
     ---
