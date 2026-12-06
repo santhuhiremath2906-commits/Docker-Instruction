@@ -426,10 +426,11 @@ In the following steps, we'll create the network first and then attach the MySQL
       docker network create todo-app
     ```
   To check the list of docker networks
-
-    ```bash  
-    docker network ls
+  
+      ```bash
+      docker network ls
     ```
+
 2. Start a MySQL container and attach it to the network. You're also going to define a few environment variables that the database will use to initialize the database. 
     
     ---
